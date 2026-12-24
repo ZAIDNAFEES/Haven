@@ -1,0 +1,6 @@
+{
+  "name": "PulseID",
+  "description": "Offline-first Emergency Lock-Screen Medical ID, Personal SOS Beacon, Fake Call Escape, and CPR Rhythm Kit designed for mobile, web, and Android APK.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

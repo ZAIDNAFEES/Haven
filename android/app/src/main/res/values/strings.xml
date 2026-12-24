@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PulseID</string>
+    <string name="title_activity_main">PulseID</string>
+    <string name="package_name">app.pulseid.safety</string>
+    <string name="custom_url_scheme">app.pulseid.safety</string>
+</resources>

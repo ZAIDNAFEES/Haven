@@ -1,0 +1,14 @@
+{
+  "appId": "app.pulseid.safety",
+  "appName": "PulseID",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0B0D10",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
